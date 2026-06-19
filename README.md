@@ -57,7 +57,7 @@ Pin Out:
   <tr>
     <td>38</td>
     <td>SDIO CLK</td>
-     <td rowspan="5">Micro SD Card<br>Each SDIO Line has a 10k Pullup</td>
+     <td rowspan="6">Micro SD Card<br>Each SDIO Line has a 10k Pullup</td>
   </tr>
   <tr>
     <td>40</td>
@@ -81,7 +81,7 @@ Pin Out:
   </tr>
    <td>1</td>
     <td>Codec EN</td>
-     <td rowspan="5">ES8311 I2S Audio Codec<br>Output through "8002E" 2W/4Ohm Amplifier<br> Also decodes Microphone </td>
+    <td rowspan="6">ES8311 I2S Audio Codec<br>Output through "8002E" 2W/4Ohm Amplifier<br> Also decodes Microphone </td>
   </tr>
   <tr>
     <td>4</td>
@@ -105,15 +105,20 @@ Pin Out:
   </tr>
    </tr>
    <td>RXD0(43)</td>
-    <td>UART RX</td>
+   <td>UART RX</td>
   </tr>
   <tr>
     <td>TXD0(44)</td>
     <td>UART TX</td>
   </tr>
-   <tr>
+  <tr>
    <td>19</td>
-    <td>USB D-</td>
+   <td>USB D-</td>
+   <td rowspan="2">Direct connection to the USB Port </td>
+  </tr>
+  <tr>
+   <td>20</td>
+   <td>USB D+</td>
   </tr>
   <tr>
     <td>42</td>
