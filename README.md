@@ -140,6 +140,6 @@ Pin Out:
    <tr>
     <td>9</td>
     <td>Battery </td>
-    <td>Voltage Sense through 2x20kOhm voltage divider<br>Charging IC: LTC4054-4.2, set  to about 300mA</td>
+    <td>Voltage Sense through 2x20kOhm voltage divider<br>Charging IC: Like LTC4054-4.2, probably HM4054H<br>Charing current set to about 300mA</td>
   </tr>
 </table>
