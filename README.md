@@ -8,6 +8,10 @@ Currently, only the Touch driver is given, because it was a pain figuring it out
 The publically available datasheet mentions features and registers that are not functional. 
 It can only detect up to two touches, no gestures.
 
+Specs: 
+ESP32-S3 with 8MB OPI PSRAM in-package
+16MB Flash QIO 80MHz
+
 Pin Out:
 <table>
   <tr>
