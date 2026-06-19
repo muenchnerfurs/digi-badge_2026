@@ -1,6 +1,13 @@
 # digi-badge_2026
 Docs and other ressources about the Furvaria 2026 digibadge
 
+In the directories you'll find the source files. 
+
+Currently, only the Touch driver is given, because it was a pain figuring it out.
+
+The publically available datasheet mentions features and registers that are not functional. 
+It can only detect up to two touches, no gestures.
+
 Pin Out:
 <table>
   <tr>
